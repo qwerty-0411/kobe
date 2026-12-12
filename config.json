@@ -8,9 +8,14 @@
   ],
   "files": [
     {
-      "name": "game_patch_1.39.13.16276.pak",
+      "name": "广角加秒趴  (5MB)",
       "size": 5218323,
       "url": "https://testingcf.jsdelivr.net/gh/qwerty-0411/kobe@main/game_patch_1.39.13.16276.pak"
+    },
+    {
+      "name": "内透  (21MB)",
+      "size": 21522531,
+      "url": "https://testingcf.jsdelivr.net/gh/qwerty-0411/kobe@main/neitou_16290.pak"
     }
   ]
 }
